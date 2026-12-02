@@ -26,7 +26,7 @@ Participo do **AWS re/Start**, pela Rede Cidadã Recife, em preparação para a 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://zleib.vercel.app/#projects"><img src="https://zleib.vercel.app/images/project-zjtech-pdv.svg" alt="ZJTech PDV para lojas de conveniência" width="100%"></a><br>
+      <a href="https://zleib.vercel.app/#projects"><img src="https://raw.githubusercontent.com/EuJotaj/EuJotaj/main/assets/zjtech-pdv.webp" alt="Frente de caixa do ZJTech PDV" width="100%"></a><br>
       <b>ZJTech PDV</b> · Aplicativo Windows<br>
       Sistema local para lojas de conveniência com frente de caixa, catálogo, estoque, turnos e relatórios. Funciona sem internet no uso diário.<br>
       <sub>React · TypeScript · Node.js · Express · SQLite</sub><br><br>
