@@ -11,7 +11,7 @@
   <a href="mailto:gabriel.zleib@gmail.com"><b>E-mail</b></a>
 </p>
 
-<p align="center">🟢 <b>Buscando estágio</b> · Desenvolvimento Web ou Cloud Computing</p>
+<p align="center">🟢 <b>Buscando estágio</b> · Desenvolvimento Web ou Cloud Computing<br>💼 <b>Aberto a projetos freelance</b> · sites e aplicações sob medida</p>
 
 ### + (Sobre mim)
 
