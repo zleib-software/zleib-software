@@ -1,7 +1,9 @@
+<a href="https://zleib.vercel.app">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-escuro.svg">
   <img alt="Gabriel Pereira, ou ZLEIB. Full-Stack Developer. Aplicações para web e desktop. Da interface à nuvem." src="./assets/banner-claro.svg" width="100%">
 </picture>
+</a>
 
 <p align="center">
   <a href="https://zleib.vercel.app"><b>Portfólio</b></a> &nbsp;·&nbsp;
