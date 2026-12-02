@@ -33,8 +33,8 @@ Participo do **AWS re/Start**, pela Rede Cidadã Recife, em preparação para a 
       <a href="https://zleib.vercel.app/#projects">Conhecer no portfólio →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://zleib.vercel.app/#projects"><img src="https://zleib.vercel.app/images/project-trading.jpg?v=2" alt="Landing page internacional da OMPAR Group" width="100%"></a><br>
-      <b>OMPAR Group</b> · Web internacional · EN / ES<br>
+      <a href="https://zleib.vercel.app/#projects"><img src="https://zleib.vercel.app/images/project-trading.jpg?v=2" alt="Landing page internacional de comércio exterior" width="100%"></a><br>
+      <b>Landing page internacional de comércio exterior</b> · Web internacional · EN / ES<br>
       Landing page de comércio exterior com conteúdo em inglês e espanhol, carrossel de produtos, indicadores da operação e canais de contato para compradores internacionais.<br>
       <sub>React · TypeScript · Tailwind CSS · Shadcn UI · Swiper</sub><br><br>
       <a href="https://zleib.vercel.app/#projects">Conhecer no portfólio →</a>
